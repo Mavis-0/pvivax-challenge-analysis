@@ -1,0 +1,20 @@
+transcripts 92, samples 86, volunteers 16 (naive 7, pre-exposed 9)
+                                         model fdr05 fdr05_lfc1 up_at_DX
+1 unpaired (as in the original course project)    26          6       10
+2                  paired (volunteer as block)    37          6       14
+  down_at_DX
+1         16
+2         23
+                             contrast fdr05 min_adj_p
+1                         DAY5_vs_PRE     0  6.53e-01
+2                         DAY7_vs_PRE     0  6.82e-02
+3                         DAY9_vs_PRE     0  1.30e-01
+4                           DX_vs_PRE    47  1.15e-09
+5                         MTH4_vs_PRE     0  2.95e-01
+6 DX_response_naive_minus_pre_exposed     0  9.98e-01
+   comparison  n n_pre loso_auc
+1 DAY5 vs PRE 14    16    0.562
+2 DAY7 vs PRE 14    16    0.625
+3 DAY9 vs PRE 16    16    0.660
+4   DX vs PRE 11    16    0.858
+5 MTH4 vs PRE 15    16    0.471
