@@ -1,6 +1,6 @@
-# Blood transcript response to a controlled *Plasmodium vivax* challenge: a paired re-analysis
+# Blood transcript response to a controlled *Plasmodium vivax* challenge: a paired analysis
 
-A small re-analysis of a public dataset (GEO [GSE67469](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67469); Rojas-Peña et al., *PLoS Negl Trop Dis* 2015). It began as a course project (PABIO 536, University of Washington, spring 2025) that compared two time points with GEO2R. In November 2026 I redid the analysis in R so that each volunteer serves as their own control, and added three questions.
+A small analysis of a public dataset (GEO [GSE67469](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67469); Rojas-Peña et al., *PLoS Negl Trop Dis* 2015). It began as a course project (PABIO 536, University of Washington, spring 2025) that compared two time points with GEO2R. In November 2026 I redid the analysis in R so that each volunteer serves as their own control, and added three questions.
 
 ## Data
 
