@@ -1,5 +1,5 @@
 # Analysis of GSE67469: whole-blood response to a controlled Plasmodium vivax challenge.
-# 96-transcript Fluidigm RT-qPCR panel, 16 volunteers (7 malaria-naive, 9 pre-exposed), 6 time points.
+# 92-transcript Fluidigm RT-qPCR panel, 16 volunteers (7 malaria-naive, 9 pre-exposed), 6 time points.
 #
 # Usage: Rscript 01_analysis.R <GSE67469_series_matrix.txt.gz> <annotation.txt> <out_dir>
 #
